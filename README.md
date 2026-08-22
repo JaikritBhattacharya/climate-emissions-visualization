@@ -1,33 +1,31 @@
-# Climate, Emissions, and Space-Activity Visualization
+# Climate, Emissions, and Space-Data Visualization
 
-A multi-dataset R analysis focused on communicating long-run trends with clear, comparable graphics.
+This was mainly a data-visualization exercise in R. I worked with three public time-series datasets and tried to make the comparisons readable without turning descriptive charts into causal claims.
 
-## Questions explored
+## Questions
 
-- How have annual CO2 emissions evolved in the United States, India, and Pakistan since 1920?
-- How do global emissions and temperature anomalies change over the same period?
-- How has the annual number of objects launched into space changed by country since 2010?
+- How did annual CO2 emissions change in the United States, India, and Pakistan after 1920?
+- How did global emissions and temperature anomalies move over the same period?
+- How did annual space-launch counts change by country after 2010?
 
-## Methods
+The space-launch analysis is a separate question. I am not using it as an explanation for climate change.
 
-- Filter and reshape public time-series datasets with `dplyr`
-- Parse dates using `lubridate`
-- Compare base R and `ggplot2` visualization workflows
-- Use consistent units, labels, mathematical notation, and manually controlled color scales
-- Aggregate country-level emissions for categorical comparison
+## What I practiced
 
-## Data
+- Filtering and reshaping time-series data with `dplyr`
+- Parsing dates with `lubridate`
+- Building the same idea in base R and `ggplot2`
+- Controlling labels, units, notation, and colors
+- Aggregating country-level observations
 
-The `activity03/` directory contains the analysis inputs, including annual emissions, global temperature anomalies, and space-launch activity. The datasets are included for instructional use; consult their embedded metadata and original providers before using them for research.
+The input files are in `activity03/`. Check their embedded metadata and original providers before reusing them for research.
 
-## Run locally
+## Running it
 
 ```r
 install.packages(c("dplyr", "ggplot2", "lubridate"))
 ```
 
-The script was written in Posit Cloud and uses `/cloud/project/activity03/...` paths. Replace those paths with repository-relative paths before running locally.
+The script uses Posit Cloud paths. Replace `/cloud/project/activity03/...` with repository-relative paths.
 
-## Interpretation limits
-
-The figures are descriptive. Similar movement in global emissions and temperature anomalies is not, by itself, a causal estimate; causal attribution requires a research design that controls for additional mechanisms and confounders.
+These figures are descriptive. Similar movement in two series is not enough to establish causality.
