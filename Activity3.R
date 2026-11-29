@@ -1,8 +1,7 @@
-install.packages(c("ggplot2","dplyr"))
 library(ggplot2)
 library(dplyr)
 
-datCO2<- read.csv("/cloud/project/activity03/annual-co-emissions-by-region.csv")
+datCO2<- read.csv("activity03/annual-co-emissions-by-region.csv")
 
 colnames(datCO2)[4]<-"CO2" #overwrites 4th column
 
@@ -36,7 +35,7 @@ ggplot(NorthA,
 
 
 #In class prompts -----
-climate<- read.csv("/cloud/project/activity03/climate-change.csv")
+climate<- read.csv("activity03/climate-change.csv")
 
 #install.packages('lubridate')
 library(lubridate)
@@ -133,7 +132,7 @@ ggplot(worldTemp,aes(x=date, y= temperature_anomaly))+
 
 
 #Q3: Number of objects in space by country since 2010.
-spaceobject<- read.csv("/cloud/project/activity03/spaceobject.csv")
+spaceobject<- read.csv("activity03/spaceobject.csv")
 colnames(spaceobject)[4]<-"objects"
 colnames(spaceobject)[1]<-"Country"
 
